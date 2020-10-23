@@ -55,7 +55,7 @@ bobra 中实现了精简版的 cobra 的功能, 使得命令行程序开发者�
 * [Command.Execute](#example_Command_Execute)
 
 #### <a name="pkg-files">Package files</a>
-[command.go](github.com/BOBBAIcloudwithpants/bobra/command.go) [error.go](github.com/BOBBAIcloudwithpants/bobra/error.go) [utils.go](github.com/BOBBAIcloudwithpants/bobra/utils.go) 
+[command.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/command.go) [error.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/error.go) [utils.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/utils.go) 
 
 
 
