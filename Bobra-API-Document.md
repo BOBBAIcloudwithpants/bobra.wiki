@@ -110,7 +110,31 @@ func (c *Command) AddCommand(cmds ...*Command)
 ```
 添加子命令
 
-### Example
+#### Example: Command.AddCommand
+```go
+func ExampleCommand_AddCommand() {
+	// 子命令
+	var s1 = &Command{
+		Use:     "test",
+		Short:   "test",
+		Long:    "test",
+		Example: "test",
+	}
+
+	// 根命令
+	var r = &Command{
+		Use:     "root",
+		Short:   "root",
+		Long:    "root test",
+		Example: "root test",
+	}
+	r.AddCommand(s1)
+	fmt.Println(r.findSubCmd("test").Name())
+	// Output: test
+}
+```
+
+
 
 
 
