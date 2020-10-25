@@ -5,7 +5,6 @@
 
 * [Overview](#pkg-overview)
 * [Index](#pkg-index)
-* [Examples](#pkg-examples)
 
 ## <a name="pkg-overview">Overview</a>
 bobra 是一个模仿了 github.com/spf13/cobra 的包。
@@ -49,10 +48,6 @@ bobra 中实现了精简版的 cobra 的功能, 使得命令行程序开发者�
 * [type ObjectNotFound](#ObjectNotFound)
   * [func (e ObjectNotFound) Error() string](#ObjectNotFound.Error)
 
-#### <a name="pkg-examples">Examples</a>
-* [Command.AddCommand](#example_Command_AddCommand)
-* [Command.CommandPath](#example_Command_CommandPath)
-* [Command.Execute](#example_Command_Execute)
 
 #### <a name="pkg-files">Package files</a>
 [command.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/command.go) [error.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/error.go) [utils.go](https://github.com/BOBBAIcloudwithpants/bobra/blob/main/utils.go) 
@@ -109,31 +104,6 @@ type Command struct {
 func (c *Command) AddCommand(cmds ...*Command)
 ```
 添加子命令
-
-#### Example: Command.AddCommand
-```go
-func ExampleCommand_AddCommand() {
-	// 子命令
-	var s1 = &Command{
-		Use:     "test",
-		Short:   "test",
-		Long:    "test",
-		Example: "test",
-	}
-
-	// 根命令
-	var r = &Command{
-		Use:     "root",
-		Short:   "root",
-		Long:    "root test",
-		Example: "root test",
-	}
-	r.AddCommand(s1)
-	fmt.Println(r.findSubCmd("test").Name())
-	// Output: test
-}
-```
-
 
 
 
